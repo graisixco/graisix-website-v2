@@ -1,0 +1,1 @@
+(()=>{const b=document.querySelector('.menu-toggle'),n=document.querySelector('.site-nav');if(b&&n)b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',String(o))});document.querySelectorAll('[data-year]').forEach(x=>x.textContent=new Date().getFullYear())})();

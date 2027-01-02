@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://graisix.com/sitemap.xml
+Sitemap: https://graisixco.github.io/graisix-website-v2/sitemap.xml
 

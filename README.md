@@ -1,20 +1,19 @@
-# GRAISIX Technologies — Website v2
+# GRAISIX Technologies — one-page site
 
-Responsive multi-page static website for GitHub Pages.
+A static, accessible GRAISIX homepage with in-page sections for the brand, areas of exploration, projects, founder and vision. Privacy, terms, cookies and refunds remain as separate supporting policy pages. A custom `404.html` is also included.
 
-## Pages
-Home, About, Technologies, Projects, Founder, Vision, Contact, Privacy Notice (draft), Website Terms (draft).
+## Build characteristics
 
-## Development
-Open index.html in a browser or run a local static server.
+- Plain HTML, CSS and JavaScript. There is no package manifest or installed dependency tree.
+- System fonts and local SVG art. No analytics, advertisements, remote fonts, third-party embeds, login, database or API are included.
+- The privacy, terms, cookie and refund pages describe the current static site, operator and contact route.
+- The footer links to the public feedback and support email. No web form is enabled; a static page cannot provide server-side validation, spam filtering or rate limiting by itself.
+- Analytics, advertising, social widgets and third-party embeds are not enabled. The cookie notice stores only an essential preference in browser local storage.
+- The source has a CSP meta policy. GitHub Pages does not provide a project-level response-header configuration here, so headers such as HSTS, `X-Frame-Options`, `X-Content-Type-Options` and a response CSP must be configured at the hosting/CDN layer.
 
-## Before launch
-1. Confirm every project description and status.
-2. Add approved contact details and restore a verified contact form endpoint if required.
-3. Review and replace the draft Privacy Notice and Terms with appropriate final wording.
-4. Add approved social profile links if desired.
-5. Test navigation, accessibility, mobile layouts and links.
-6. Confirm canonical URL, sitemap and robots settings after deciding the final deployment URL.
-7. Do not connect this repository to the live graisix.com domain until final approval.
+## Publishing
 
-No fabricated testimonials, customer counts, revenue figures or product availability claims are used. The contact page intentionally does not display a potentially inactive email address or an unverified form.
+The requested deployment target is `https://graisixco.github.io/graisix-website-v2/`. This repository is separate from `graisixco/graisix`.
+
+GitHub Pages serves this site over HTTPS. Confirm the published URL and certificate after the branch is deployed.
+

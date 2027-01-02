@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">GRAISIX project illustration</title>
+  <desc id="desc">A phone diagnostics screen beside a small rover and connected circuit points.</desc>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="42%" r="68%">
+      <stop offset="0" stop-color="#55c8d9" stop-opacity=".16"/>
+      <stop offset=".54" stop-color="#55c8d9" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#0b0e12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#18272d"/>
+      <stop offset="1" stop-color="#0e151a"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#55c8d9" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" rx="24" fill="#10171c"/>
+  <rect width="640" height="480" rx="24" fill="url(#glow)"/>
+  <g fill="none" stroke="#82dce6" stroke-opacity=".24" stroke-width="1.2">
+    <path d="M83 101h68l27 27h47"/>
+    <path d="M465 102h-36l-34 34h-21"/>
+    <path d="M83 357h65l29-29h42"/>
+    <path d="M550 350h-58l-32-33h-28"/>
+    <circle cx="83" cy="101" r="4" fill="#55c8d9" fill-opacity=".75"/>
+    <circle cx="465" cy="102" r="4" fill="#55c8d9" fill-opacity=".75"/>
+    <circle cx="83" cy="357" r="4" fill="#55c8d9" fill-opacity=".75"/>
+    <circle cx="550" cy="350" r="4" fill="#55c8d9" fill-opacity=".75"/>
+  </g>
+  <g filter="url(#soft-shadow)">
+    <rect x="107" y="104" width="170" height="272" rx="24" fill="#080c10" stroke="#75d6e0" stroke-opacity=".76" stroke-width="2"/>
+    <rect x="118" y="118" width="148" height="238" rx="15" fill="url(#screen)" stroke="#d9dde5" stroke-opacity=".08"/>
+    <rect x="162" y="126" width="60" height="5" rx="2.5" fill="#d9dde5" fill-opacity=".32"/>
+    <text x="136" y="164" fill="#d9dde5" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">DEVICE CHECK</text>
+    <circle cx="193" cy="218" r="37" fill="#0d1a1f" stroke="#55c8d9" stroke-width="2"/>
+    <circle cx="193" cy="218" r="25" fill="none" stroke="#55c8d9" stroke-opacity=".32"/>
+    <path d="m181 218 8 8 17-19" fill="none" stroke="#8be1e9" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <text x="193" y="274" fill="#f4f5f6" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Diagnostics ready</text>
+    <rect x="135" y="292" width="116" height="7" rx="3.5" fill="#d9dde5" fill-opacity=".12"/>
+    <rect x="135" y="292" width="79" height="7" rx="3.5" fill="#55c8d9"/>
+    <rect x="135" y="310" width="88" height="6" rx="3" fill="#d9dde5" fill-opacity=".14"/>
+    <rect x="135" y="326" width="105" height="6" rx="3" fill="#d9dde5" fill-opacity=".1"/>
+  </g>
+  <g filter="url(#soft-shadow)">
+    <path d="M352 269 373 220h113l23 49v61H352z" fill="#151f25" stroke="#8be1e9" stroke-opacity=".68" stroke-width="2"/>
+    <path d="m383 220 14-39h67l19 39z" fill="#111b20" stroke="#8be1e9" stroke-opacity=".48" stroke-width="2"/>
+    <path d="M399 188h25v29h-36zM433 188h26l11 29h-37z" fill="#19313a" stroke="#55c8d9" stroke-opacity=".65"/>
+    <rect x="341" y="269" width="169" height="20" rx="8" fill="#1b2a31"/>
+    <circle cx="376" cy="327" r="24" fill="#080c10" stroke="#8be1e9" stroke-width="3"/>
+    <circle cx="476" cy="327" r="24" fill="#080c10" stroke="#8be1e9" stroke-width="3"/>
+    <circle cx="376" cy="327" r="8" fill="#55c8d9" fill-opacity=".58"/>
+    <circle cx="476" cy="327" r="8" fill="#55c8d9" fill-opacity=".58"/>
+    <path d="M422 280h28" stroke="#55c8d9" stroke-linecap="round" stroke-width="3"/>
+  </g>
+  <g fill="#8be1e9" font-family="Arial, sans-serif" font-weight="700" letter-spacing="1.4">
+    <text x="106" y="417" font-size="10">DEV-ICE / DIAGNOSTICS</text>
+    <text x="384" y="417" font-size="10">ROBORACER / CONTROL</text>
+  </g>
+  <path d="M320 44v18m0 356v18M50 240h18m504 0h18" stroke="#55c8d9" stroke-opacity=".26" stroke-linecap="round"/>
+</svg>
